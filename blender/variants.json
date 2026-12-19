@@ -1,0 +1,103 @@
+{
+ "v00_original": {
+  "title": "Original (game mesh, bind pose)",
+  "keys": {}
+ },
+ "v01_ridge_1.5": {
+  "title": "Brow ridge back 1.5 mm",
+  "keys": {
+   "ridge_back": 1.5
+  }
+ },
+ "v02_ridge_3": {
+  "title": "Brow ridge back 3 mm",
+  "keys": {
+   "ridge_back": 3.0
+  }
+ },
+ "v03_ridge_4.5_glabella": {
+  "title": "Brow ridge back 4.5 mm + glabella 1 mm",
+  "keys": {
+   "ridge_back": 4.5,
+   "glabella_back": 1.0
+  }
+ },
+ "v04_brows_up_1.5": {
+  "title": "Brows up 1.5 mm (flat)",
+  "keys": {
+   "brows_up_flat": 1.5
+  }
+ },
+ "v05_brows_up_2_arched": {
+  "title": "Brows up 2 mm, arched",
+  "keys": {
+   "brows_up_arched": 2.0
+  }
+ },
+ "v06_ridge_3_brows_1.5": {
+  "title": "Ridge back 3 mm + brows up 1.5 mm arched",
+  "keys": {
+   "ridge_back": 3.0,
+   "brows_up_arched": 1.5
+  }
+ },
+ "v07_ridge_brows_eyes": {
+  "title": "Ridge 3 + brows 1.5 arched + eyes forward 1 mm",
+  "keys": {
+   "ridge_back": 3.0,
+   "brows_up_arched": 1.5,
+   "eyes_forward": 1.0
+  }
+ },
+ "v08_ridge_brows_jaw": {
+  "title": "Ridge 3 + brows 1.5 arched + jaw narrower 1.5 mm",
+  "keys": {
+   "ridge_back": 3.0,
+   "brows_up_arched": 1.5,
+   "jaw_narrow": 1.5
+  }
+ },
+ "v09_strong_upper": {
+  "title": "Ridge 4 + glabella 1 + brows 2 arched + eyes forward 1",
+  "keys": {
+   "ridge_back": 4.0,
+   "glabella_back": 1.0,
+   "brows_up_arched": 2.0,
+   "eyes_forward": 1.0
+  }
+ },
+ "v10_balanced_all": {
+  "title": "Ridge 3 + glabella 0.5 + brows 1.5 arched + eyes 1 + jaw 1.5",
+  "keys": {
+   "ridge_back": 3.0,
+   "glabella_back": 0.5,
+   "brows_up_arched": 1.5,
+   "eyes_forward": 1.0,
+   "jaw_narrow": 1.5
+  }
+ },
+ "v11_v10_soft_outer_brows": {
+  "title": "v10 + outer brows less pressed in 1 mm + eyes forward 1.5 mm + under the eyes forward 0.7 mm",
+  "keys": {
+   "ridge_back": 3.0,
+   "glabella_back": 0.5,
+   "brows_up_arched": 1.5,
+   "eyes_forward": 1.5,
+   "jaw_narrow": 1.5,
+   "ridge_outer_less": 1.0,
+   "under_eyes_forward": 0.7
+  }
+ },
+ "v12_v11_stronger": {
+  "title": "v11 with every edit about 1.5x stronger",
+  "keys": {
+   "ridge_back": 4.5,
+   "glabella_back": 0.8,
+   "brows_up_arched": 2.2,
+   "eyes_forward": 2.0,
+   "jaw_narrow": 2.2,
+   "ridge_outer_less": 1.5,
+   "under_eyes_forward": 1.0
+  }
+ }
+}

@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/
+.vs/
+.vscode/
+*.user
+__pycache__/
+# Built from the game files by build.ps1 (tools/*.py)
+src/*.bin.gz
+# Blender pipeline output (blender/build-blend.ps1): game data and scenes made from it
+blender/work/
